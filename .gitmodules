@@ -2,9 +2,15 @@
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
 	branch = HEAD
+[submodule "Cohort2Trajectory"]
+	path = Cohort2Trajectory
+	url = https://github.com/healthinformaticsut/cohort2trajectory
 [submodule "CohortContrast"]
 	path = CohortContrast
 	url = https://github.com/healthinformaticsut/cohortcontrast
+[submodule "TrajectoryMarkovAnalysis"]
+	path = TrajectoryMarkovAnalysis
+	url = https://github.com/healthinformaticsut/trajectorymarkovanalysis
 [submodule "syrona"]
 	path = syrona
 	url = https://github.com/healthinformaticsut/syrona
